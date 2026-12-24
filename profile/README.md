@@ -30,18 +30,30 @@ We design, develop and maintain custom software, enterprise business systems, co
 | IT Infrastructure | Hosting, deployment and infrastructure management |
 | Managed IT Services | Technical support, maintenance and system enhancements |
 
+
 ## Technology & Engineering
 
-Our technology capabilities include:
+Ramatlhare Group adopts a technology-agnostic engineering approach, selecting programming languages, frameworks, platforms and infrastructure according to the technical and commercial requirements of each project.
 
-- Java and Spring Boot
-- PHP and Laravel
-- JavaScript, TypeScript and React
-- HTML and CSS
-- Flutter and Dart
-- MySQL and MariaDB
-- REST APIs and system integrations
-- Git, GitHub and CI/CD
+Our engineering focus spans:
+
+- Enterprise Software Engineering
+- Full-Stack Web Application Development
+- Mobile Application Development
+- Database Engineering and Data Management
+- Cloud Computing and Infrastructure
+- API Development and Systems Integration
+- Artificial Intelligence and Intelligent Automation
+- Business Intelligence and Data Analytics
+- Software Architecture and Scalable Systems
+- Cybersecurity and Application Security
+- DevOps and Continuous Integration
+- Software Testing and Quality Assurance
+- Multi-Tenant SaaS Platforms
+- Digital Transformation and Business Process Automation
+
+We embrace established and emerging technologies to deliver maintainable, secure and scalable solutions without restricting our clients to a single programming language, framework or technology ecosystem.
+
 
 ## Our Engineering Principles
 
